@@ -7,15 +7,15 @@
   <meta name="description" content="리원컴퍼니 주식회사(REONE COMPANY Co., Ltd.) 공식 홈페이지 — 회사소개, 주요사업, 정관 제4조(공고방법)에 따른 전자공고 및 회사 정보.">
   <meta name="author" content="REONE COMPANY Co., Ltd.">
   <meta name="theme-color" content="#0F1D3A">
-  <link rel="canonical" href="https://reonecompany.github.io/">
+  <link rel="canonical" href="https://reonecompany.github.io/ReoneCompany/">
 
   <!-- 소셜 공유 미리보기 -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="REONE COMPANY">
   <meta property="og:title" content="리원컴퍼니 주식회사 | REONE COMPANY Co., Ltd.">
-  <meta property="og:description" content="신뢰를 연결하는 금융·마케팅·자산 파트너. 리원컴퍼니 주식회사 공식 홈페이지 및 전자공고 페이지입니다.">
-  <meta property="og:url" content="https://reonecompany.github.io/">
-  <meta property="og:image" content="https://reonecompany.github.io/assets/logo-navy.png">
+  <meta property="og:description" content="신뢰를 연결하는 금융·마케팅 파트너. 리원컴퍼니 주식회사 공식 홈페이지 및 전자공고 페이지입니다.">
+  <meta property="og:url" content="https://reonecompany.github.io/ReoneCompany/">
+  <meta property="og:image" content="https://reonecompany.github.io/ReoneCompany/assets/logo-navy.png">
   <meta name="twitter:card" content="summary_large_image">
 
   <!-- 파비콘 (엠블럼 이미지 재사용) -->
@@ -428,6 +428,17 @@
       font-size: 15px; font-weight: 600; letter-spacing: .03em;
       color: var(--muted);
     }
+    .fact-url {
+      display: block;
+      font-size: 13px;
+      letter-spacing: -.01em;
+      line-height: 1.65;
+      overflow-wrap: anywhere;
+      color: var(--ink);
+      transition: color .2s var(--ease);
+    }
+    .fact-url:hover { color: var(--cobalt); }
+    .fact-url .nw { white-space: nowrap; }
 
     /* ==========================================================================
        6. 회사소개 (ABOUT)
@@ -513,8 +524,8 @@
     }
     .biz-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(24px, 2.4vw, 32px);
     }
     .biz-card {
       position: relative;
@@ -944,6 +955,7 @@
       .fact { padding: 20px 18px; }
       .fact-label { font-size: 10.5px; letter-spacing: .1em; }
       .fact-value { font-size: 14px; }
+      .fact-url { font-size: 11px; }
 
       .about-quote { padding: 22px 22px; }
 
@@ -989,8 +1001,8 @@
     "@type": "Organization",
     "name": "리원컴퍼니 주식회사",
     "alternateName": "REONE COMPANY Co., Ltd.",
-    "url": "https://reonecompany.github.io/",
-    "logo": "https://reonecompany.github.io/assets/logo-light.png",
+    "url": "https://reonecompany.github.io/ReoneCompany/",
+    "logo": "https://reonecompany.github.io/ReoneCompany/assets/logo-light.png",
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "KR",
@@ -1046,10 +1058,10 @@
             <span class="hero-title-ko">리원컴퍼니 주식회사</span>
           </h1>
 
-          <p class="hero-tagline">신뢰를 연결하는 <em>금융·마케팅·자산</em> 파트너</p>
+          <p class="hero-tagline">신뢰를 연결하는 <em>금융·마케팅</em> 파트너</p>
           <p class="hero-desc">
-            리원컴퍼니 주식회사는 대출성 금융상품 판매대리·중개 상담을 비롯해
-            광고대행·디지털 마케팅, 부동산 임대 및 자산관리 서비스를 제공하는 법인입니다.
+            리원컴퍼니 주식회사는 대출성 금융상품 판매대리·중개 상담과
+            광고대행·디지털 마케팅 서비스를 제공하는 법인입니다.
             원칙 있는 업무 수행과 투명한 정보 안내로 고객과의 신뢰를 최우선으로 합니다.
           </p>
 
@@ -1085,7 +1097,7 @@
           </div>
           <div class="fact">
             <span class="fact-label">사업분야</span>
-            <span class="fact-value">금융상품 중개 · 마케팅 · 부동산</span>
+            <span class="fact-value">금융상품 중개 · 마케팅</span>
           </div>
           <div class="fact">
             <span class="fact-label">공고방법</span>
@@ -1093,7 +1105,7 @@
           </div>
           <div class="fact">
             <span class="fact-label">공식 홈페이지</span>
-            <span class="fact-value">reonecompany.<wbr>github.<wbr>io</span>
+            <span class="fact-value"><a class="fact-url" href="https://reonecompany.github.io/ReoneCompany/" target="_blank" rel="noopener"><span class="nw">reonecompany.github.io/</span><wbr><span class="nw">ReoneCompany/</span></a></span>
           </div>
         </div>
       </div>
@@ -1108,7 +1120,7 @@
           <p class="eyebrow">01 — ABOUT US</p>
           <h2 class="section-title" id="about-title">고객과 시장 사이,<br><span class="accent">신뢰</span>를 연결합니다</h2>
           <p class="section-lead">
-            리원컴퍼니는 금융·마케팅·부동산 세 영역에서 고객의 결정에 필요한 정보와
+            리원컴퍼니는 금융·마케팅 두 영역에서 고객의 결정에 필요한 정보와
             실행을 함께하는 파트너입니다.
           </p>
         </header>
@@ -1116,12 +1128,12 @@
         <div class="about-grid">
           <div class="about-story">
             <p class="about-lead">
-              리원컴퍼니 주식회사(REONE COMPANY Co., Ltd.)는 대출성 금융상품 판매대리·중개 상담,
-              광고대행·온라인 마케팅, 부동산 임대 및 자산관리를 중심으로 고객의 재무적 결정을 돕는 법인입니다.
+              리원컴퍼니 주식회사(REONE COMPANY Co., Ltd.)는 대출성 금융상품 판매대리·중개 상담과
+              광고대행·온라인 마케팅을 중심으로 고객의 선택과 성장을 돕는 법인입니다.
             </p>
             <p>
               리원컴퍼니(REONE)라는 이름에는 신뢰(Reliable)와 하나(One)의 의미를 담았습니다.
-              어렵고 복잡한 금융·부동산의 조건을 고객의 눈높이에서 정리하고,
+              어렵고 복잡한 금융의 조건을 고객의 눈높이에서 정리하고,
               과장 없이 근거 있는 정보만을 전달합니다.
             </p>
             <p>
@@ -1135,7 +1147,7 @@
             </blockquote>
           </div>
 
-          <ol class="principles" aria-label="리원컴퍼니의 세 가지 원칙">
+          <ol class="principles" aria-label="리원컴퍼니의 핵심 원칙">
             <li>
               <span class="principle-num" aria-hidden="true">01</span>
               <div>
@@ -1171,7 +1183,7 @@
           <p class="eyebrow">02 — OUR BUSINESS</p>
           <h2 class="section-title" id="business-title">주요사업</h2>
           <p class="section-lead">
-            리원컴퍼니 주식회사가 제공하는 세 가지 핵심 사업 분야입니다.
+            리원컴퍼니 주식회사가 제공하는 두 가지 핵심 사업 분야입니다.
           </p>
         </header>
 
@@ -1219,29 +1231,6 @@
             </ul>
             <p class="biz-note">
               고객과 시장의 특성에 맞춘 채널과 메시지를 함께 설계합니다.
-            </p>
-          </article>
-
-          <!-- 사업 카드 3 -->
-          <article class="biz-card">
-            <div class="biz-top">
-              <span class="biz-num" aria-hidden="true">03</span>
-              <span class="biz-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 9h1.5M9 13h1.5M13.5 9H15M13.5 13H15"/><path d="M10 21v-4h4v4"/></svg>
-              </span>
-            </div>
-            <h3>부동산 임대 및<br>자산관리</h3>
-            <p>
-              부동산 임대와 관련된 제반 업무 및 자산관리 서비스를 제공하며,
-              안정적인 임대 운영과 자산 가치 관리에 주력합니다.
-            </p>
-            <ul class="biz-list">
-              <li>부동산 임대 운영 및 관리</li>
-              <li>임대차 관련 제반 업무</li>
-              <li>자산관리 및 운영 지원</li>
-            </ul>
-            <p class="biz-note">
-              임대 조건과 계약 사항은 관계 법령에 따라 투명하게 안내합니다.
             </p>
           </article>
         </div>
@@ -1428,7 +1417,7 @@
           <span class="footer-mark" aria-hidden="true"></span>
           <p class="footer-en">REONE COMPANY</p>
           <p class="footer-ko">리원컴퍼니 주식회사</p>
-          <p class="footer-tag">신뢰를 연결하는 금융·마케팅·자산 파트너</p>
+          <p class="footer-tag">신뢰를 연결하는 금융·마케팅 파트너</p>
         </div>
 
         <div class="footer-info">
